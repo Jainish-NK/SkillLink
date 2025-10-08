@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillLink - Connecting You with Local Expertise</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo" onclick="showPage('home')">
+                    <i class="fas fa-hands-helping"></i>
+                    SkillLink
+                </a>
+                <ul class="nav-links">
+                    <li><a href="#" onclick="showPage('home')">Home</a></li>
+                    <li><a href="#" onclick="showPage('services')">Services</a></li>
+                    <li><a href="#" onclick="showPage('dashboard')">Dashboard</a></li>
+                    <li><a href="#" onclick="showPage('about')">About</a></li>
+                </ul>
+                <div class="nav-buttons">
+                    <a href="#" class="btn btn-secondary" onclick="showPage('login')">Log In</a>
+                    <a href="#" class="btn btn-primary" onclick="showPage('signup')">Sign Up</a>
+                </div>
+                <div class="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home Page -->
+    <div id="home" class="page-container active-page">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>Connecting You with Local Expertise</h1>
+                <p>Find trusted professionals for all your home service needs. Book instantly with transparent pricing
+                    and verified experts.</p>
+                <div class="search-box">
+                    <input type="text" placeholder="Find an electrician, plumber, carpenter...">
+                    <button>Search</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">Popular Services</h2>
+                <p class="section-subtitle">Find the right professional for your needs from our verified service
+                    providers</p>
+                <div class="categories">
+                    <div class="category-card" onclick="showServiceDetails('electrician')">
+                        <div class="category-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h3>Electricians</h3>
+                        <p>Wiring, installations, repairs and more</p>
+                    </div>
+                    <div class="category-card" onclick="showServiceDetails('plumber')">
+                        <div class="category-icon">
+                            <i class="fas fa-faucet"></i>
+                        </div>
+                        <h3>Plumbers</h3>
+                        <p>Leak repairs, installations, maintenance</p>
+                    </div>
+                    <div class="category-card" onclick="showServiceDetails('carpenter')">
+                        <div class="category-icon">
+                            <i class="fas fa-hammer"></i>
+                        </div>
+                        <h3>Carpenters</h3>
+                        <p>Furniture, fixtures, repairs and more</p>
+                    </div>
+                    <div class="category-card" onclick="showServiceDetails('technician')">
+                        <div class="category-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <h3>Technicians</h3>
+                        <p>Appliances, electronics, AC repairs</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="section" style="background-color: #f0f7ff;">
+            <div class="container">
+                <h2 class="section-title">Why Choose SkillLink?</h2>
+                <p class="section-subtitle">We're changing the way you find and book local service professionals</p>
+                <div class="features">
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h3>Quality Assured</h3>
+                        <p>All professionals are verified, background checked, and skill-certified.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-receipt"></i>
+                        </div>
+                        <h3>Transparent Pricing</h3>
+                        <p>No hidden costs. See upfront pricing before you book.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Trust & Safety</h3>
+                        <p>Secure payments and service guarantee for your peace of mind.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="section">
+            <div class="container">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-subtitle">Don't just take our word for it - hear from our satisfied customers</p>
+                <div class="testimonials">
+                    <div class="testimonial">
+                        <div class="testimonial-header">
+                            <div class="testimonial-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="testimonial-info">
+                                <h4>Rahul Sharma</h4>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p>"Found a great electrician through SkillLink who fixed my wiring issue in no time. The
+                            pricing was transparent and the service was excellent!"</p>
+                    </div>
+                    <div class="testimonial">
+                        <div class="testimonial-header">
+                            <div class="testimonial-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="testimonial-info">
+                                <h4>Priya Patel</h4>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p>"As a working professional, I don't have time to search for reliable service people.
+                            SkillLink made it so easy to book a plumber for my kitchen repair."</p>
+                    </div>
+                    <div class="testimonial">
+                        <div class="testimonial-header">
+                            <div class="testimonial-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="testimonial-info">
+                                <h4>Ankit Verma</h4>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <p>"The carpenter I hired through SkillLink did an amazing job building my custom bookshelf.
+                            Will definitely use the platform again!"</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Payment Trend Section -->
+        <section class="section" style="background-color: #fef7e0;">
+            <div class="container">
+                <h2 class="section-title">Payment Trends</h2>
+                <p class="section-subtitle">See how our customers prefer to pay for services</p>
+                <div class="payment-trend">
+                    <h3>Payment Method Distribution</h3>
+                    <div class="trend-bar">
+                        <div class="trend-fill"></div>
+                    </div>
+                    <div class="trend-labels">
+                        <span>Cash (40%)</span>
+                        <span>Digital (60%)</span>
+                    </div>
+                    <p style="margin-top: 15px; font-style: italic;">Digital payments are rapidly growing among our
+                        users</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section" style="background-color: var(--primary); color: white;">
+            <div class="container" style="text-align: center;">
+                <h2 class="section-title">Ready to get started?</h2>
+                <p class="section-subtitle" style="color: #e2e8f0;">Join thousands of satisfied customers and service
+                    providers</p>
+                <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-top: 40px;">
+                    <a href="#" class="btn btn-accent" onclick="showPage('services')">Book a Service</a>
+                    <a href="#" class="btn btn-secondary">Become a Provider</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Services Page -->
+    <div id="services" class="page-container">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Browse our wide range of professional services</p>
+
+            <div class="categories">
+                <div class="category-card" onclick="showServiceDetails('electrician')">
+                    <div class="category-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Electricians</h3>
+                    <p>Wiring, installations, repairs and more</p>
+                    <div class="rating" style="margin-top: 10px;">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span style="color: var(--gray); margin-left: 5px;">4.7</span>
+                    </div>
+                </div>
+                <div class="category-card" onclick="showServiceDetails('plumber')">
+                    <div class="category-icon">
+                        <i class="fas fa-faucet"></i>
+                    </div>
+                    <h3>Plumbers</h3>
+                    <p>Leak repairs, installations, maintenance</p>
+                    <div class="rating" style="margin-top: 10px;">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span style="color: var(--gray); margin-left: 5px;">4.9</span>
+                    </div>
+                </div>
+                <div class="category-card" onclick="showServiceDetails('carpenter')">
+                    <div class="category-icon">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <h3>Carpenters</h3>
+                    <p>Furniture, fixtures, repairs and more</p>
+                    <div class="rating" style="margin-top: 10px;">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span style="color: var(--gray); margin-left: 5px;">4.6</span>
+                    </div>
+                </div>
+                <div class="category-card" onclick="showServiceDetails('technician')">
+                    <div class="category-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Technicians</h3>
+                    <p>Appliances, electronics, AC repairs</p>
+                    <div class="rating" style="margin-top: 10px;">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span style="color: var(--gray); margin-left: 5px;">4.8</span>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 50px;">
+                <h3>AI-Based Recommendations</h3>
+                <p style="max-width: 600px; margin: 20px auto;">Our smart algorithm learns your preferences to recommend
+                    the best service professionals in your area.</p>
+                <div
+                    style="background: white; border-radius: var(--radius); padding: 30px; box-shadow: var(--shadow); max-width: 600px; margin: 0 auto;">
+                    <p>Based on your location and past services, we recommend:</p>
+                    <div style="display: flex; justify-content: center; gap: 20px; margin-top: 20px;">
+                        <div style="text-align: center;">
+                            <div
+                                style="width: 60px; height: 60px; background: #f0f7ff; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 10px;">
+                                <i class="fas fa-faucet" style="color: var(--primary);"></i>
+                            </div>
+                            <span>Plumbing</span>
+                        </div>
+                        <div style="text-align: center;">
+                            <div
+                                style="width: 60px; height: 60px; background: #f0f7ff; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 10px;">
+                                <i class="fas fa-bolt" style="color: var(--primary);"></i>
+                            </div>
+                            <span>Electrical</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Service Details Page -->
+    <div id="service-details" class="page-container">
+        <div class="container">
+            <div class="service-details">
+                <div>
+                    <div class="provider-info">
+                        <div class="provider-header">
+                            <div class="provider-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="provider-details">
+                                <h2 id="provider-name">Rajesh Kumar</h2>
+                                <p id="provider-skill">Electrician</p>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span style="color: var(--gray); margin-left: 5px;">4.7 (128 reviews)</span>
+                                </div>
+                                <div class="verified-badge">
+                                    <i class="fas fa-check-circle"></i> Skill Verification Badge
+                                </div>
+                            </div>
+                        </div>
+
+                        <h3>About This Service</h3>
+                        <p id="service-description">Professional electrical services including wiring, installations,
+                            repairs, and maintenance for residential and commercial properties. With over 8 years of
+                            experience, I ensure safe and efficient electrical solutions.</p>
+
+                        <h3 style="margin-top: 20px;">Service Details</h3>
+                        <ul style="padding-left: 20px; margin-top: 10px;">
+                            <li id="service-detail-1">Electrical wiring and rewiring</li>
+                            <li id="service-detail-2">Switchboard and socket installation</li>
+                            <li id="service-detail-3">Lighting fixture installation</li>
+                            <li id="service-detail-4">Electrical troubleshooting and repairs</li>
+                            <li id="service-detail-5">Safety inspections and certifications</li>
+                        </ul>
+
+                        <h3 style="margin-top: 20px;">Customer Reviews</h3>
+                        <div class="testimonials" style="margin-top: 20px;">
+                            <div class="testimonial">
+                                <div class="testimonial-header">
+                                    <div class="testimonial-avatar">
+                                        <i class="fas fa-user"></i>
+                                    </div>
+                                    <div class="testimonial-info">
+                                        <h4>Priya S.</h4>
+                                        <div class="rating">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <p>"Rajesh fixed all the electrical issues in my new apartment. He was punctual,
+                                    professional, and his work was excellent. Highly recommended!"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-pricing">
+                    <h3>Service Pricing</h3>
+                    <div class="price-item">
+                        <span>Service Call Fee</span>
+                        <span>₹200</span>
+                    </div>
+                    <div class="price-item">
+                        <span>Basic Electrical Repair</span>
+                        <span>₹500 - ₹1500</span>
+                    </div>
+                    <div class="price-item">
+                        <span>Wiring Installation</span>
+                        <span>₹2000 - ₹5000</span>
+                    </div>
+                    <div class="price-item">
+                        <span>Fixture Installation</span>
+                        <span>₹300 - ₹1000</span>
+                    </div>
+                    <div class="price-item price-total">
+                        <span>Estimated Total</span>
+                        <span>₹1000 - ₹3000</span>
+                    </div>
+
+                    <button class="btn btn-primary" style="width: 100%; margin-top: 20px;" onclick="startBooking()">Book
+                        Now</button>
+
+                    <div style="margin-top: 20px; text-align: center;">
+                        <p><i class="fas fa-shield-alt" style="color: var(--success);"></i> 100% Satisfaction Guarantee
+                        </p>
+                        <p><i class="fas fa-clock" style="color: var(--secondary);"></i> Same-day service available</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Flow -->
+    <div id="booking-flow" class="page-container">
+        <div class="container">
+            <h2 class="section-title">Book Your Service</h2>
+
+            <div class="booking-steps">
+                <div class="step active" id="step-1">
+                    <div class="step-number">1</div>
+                    <div class="step-label">Service & Provider</div>
+                </div>
+                <div class="step" id="step-2">
+                    <div class="step-number">2</div>
+                    <div class="step-label">Date & Time</div>
+                </div>
+                <div class="step" id="step-3">
+                    <div class="step-number">3</div>
+                    <div class="step-label">Confirmation</div>
+                </div>
+            </div>
+
+            <div class="booking-content" id="booking-step-1">
+                <h3>Select Service Type</h3>
+                <div class="form-group">
+                    <label for="service-type">Service Category</label>
+                    <select id="service-type" class="form-control">
+                        <option value="electrician">Electrician</option>
+                        <option value="plumber">Plumber</option>
+                        <option value="carpenter">Carpenter</option>
+                        <option value="technician">Technician</option>
+                    </select>
+                </div>
+
+                <h3 style="margin-top: 30px;">Available Providers</h3>
+                <div class="service-list">
+                    <div class="service-item" onclick="selectProvider('Rajesh Kumar')">
+                        <div class="service-info">
+                            <h4>Rajesh Kumar</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span style="color: var(--gray); margin-left: 5px;">4.7 (128 reviews)</span>
+                            </div>
+                            <div class="verified-badge" style="display: inline-flex; margin-top: 5px;">
+                                <i class="fas fa-check-circle"></i> Verified
+                            </div>
+                        </div>
+                        <div>
+                            <span style="font-weight: 600; color: var(--primary);">₹200 call fee</span>
+                        </div>
+                    </div>
+
+                    <div class="service-item" onclick="selectProvider('Amit Sharma')">
+                        <div class="service-info">
+                            <h4>Amit Sharma</h4>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span style="color: var(--gray); margin-left: 5px;">4.9 (95 reviews)</span>
+                            </div>
+                            <div class="verified-badge" style="display: inline-flex; margin-top: 5px;">
+                                <i class="fas fa-check-circle"></i> Verified
+                            </div>
+                        </div>
+                        <div>
+                            <span style="font-weight: 600; color: var(--primary);">₹250 call fee</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="booking-actions">
+                    <button class="btn btn-secondary" onclick="showPage('services')">Cancel</button>
+                    <button class="btn btn-primary" onclick="nextBookingStep(2)">Next</button>
+                </div>
+            </div>
+
+            <div class="booking-content" id="booking-step-2" style="display: none;">
+                <h3>Select Date & Time</h3>
+
+                <div class="form-group">
+                    <label for="booking-date">Preferred Date</label>
+                    <input type="date" id="booking-date" class="form-control">
+                </div>
+
+                <div class="form-group">
+                    <label for="booking-time">Preferred Time Slot</label>
+                    <select id="booking-time" class="form-control">
+                        <option value="9-11">9:00 AM - 11:00 AM</option>
+                        <option value="11-1">11:00 AM - 1:00 PM</option>
+                        <option value="1-3">1:00 PM - 3:00 PM</option>
+                        <option value="3-5">3:00 PM - 5:00 PM</option>
+                        <option value="5-7">5:00 PM - 7:00 PM</option>
+                    </select>
+                </div>
+
+                <div class="booking-actions">
+                    <button class="btn btn-secondary" onclick="prevBookingStep(1)">Back</button>
+                    <button class="btn btn-primary" onclick="nextBookingStep(3)">Next</button>
+                </div>
+            </div>
+
+            <div class="booking-content" id="booking-step-3" style="display: none;">
+                <h3>Confirm Your Booking</h3>
+
+                <div class="card" style="margin-bottom: 20px;">
+                    <h4>Booking Summary</h4>
+                    <div class="price-item">
+                        <span>Service</span>
+                        <span id="confirm-service">Electrical Repair</span>
+                    </div>
+                    <div class="price-item">
+                        <span>Provider</span>
+                        <span id="confirm-provider">Rajesh Kumar</span>
+                    </div>
+                    <div class="price-item">
+                        <span>Date & Time</span>
+                        <span id="confirm-datetime">Tomorrow, 10:00 AM - 12:00 PM</span>
+                    </div>
+                    <div class="price-item price-total">
+                        <span>Estimated Cost</span>
+                        <span id="confirm-cost">₹1000 - ₹2000</span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="payment-method">Payment Method</label>
+                    <select id="payment-method" class="form-control">
+                        <option value="cash">Pay with Cash</option>
+                        <option value="digital">Digital Payment (UPI/Card)</option>
+                    </select>
+                </div>
+
+                <div class="booking-actions">
+                    <button class="btn btn-secondary" onclick="prevBookingStep(2)">Back</button>
+                    <button class="btn btn-primary" onclick="confirmBooking()">Confirm Booking</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Page -->
+    <div id="dashboard" class="page-container">
+        <div class="container">
+            <h2 class="section-title">My Dashboard</h2>
+
+            <div class="dashboard-grid">
+                <div class="dashboard-sidebar">
+                    <ul class="sidebar-menu">
+                        <li><a href="#" class="active"><i class="fas fa-home"></i> Overview</a></li>
+                        <li><a href="#"><i class="fas fa-calendar-alt"></i> My Bookings</a></li>
+                        <li><a href="#"><i class="fas fa-history"></i> Booking History</a></li>
+                        <li><a href="#"><i class="fas fa-credit-card"></i> Payments</a></li>
+                        <li><a href="#" onclick="showPage('profile')"><i class="fas fa-user"></i> My Profile</a></li>
+                        <li><a href="#"><i class="fas fa-question-circle"></i> Help & Support</a></li>
+                    </ul>
+                </div>
+
+                <div class="dashboard-content">
+                    <h3>Welcome back, Priya!</h3>
+                    <p>Here's an overview of your recent activity on SkillLink.</p>
+
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <h3>2</h3>
+                            <p>Upcoming Services</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3>12</h3>
+                            <p>Completed Services</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3>4.8</h3>
+                            <p>Average Rating</p>
+                        </div>
+                    </div>
+
+                    <h3>Upcoming Bookings</h3>
+                    <div class="booking-list">
+                        <div class="booking-item">
+                            <div class="booking-info">
+                                <h4>Electrical Repair</h4>
+                                <p>Rajesh Kumar • Tomorrow, 10:00 AM - 12:00 PM</p>
+                            </div>
+                            <div class="booking-status status-confirmed">Confirmed</div>
+                        </div>
+                        <div class="booking-item">
+                            <div class="booking-info">
+                                <h4>Plumbing Service</h4>
+                                <p>Amit Sharma • June 15, 2:00 PM - 4:00 PM</p>
+                            </div>
+                            <div class="booking-status status-pending">Pending</div>
+                        </div>
+                    </div>
+
+                    <h3 style="margin-top: 30px;">Recent Payments</h3>
+                    <div class="booking-list">
+                        <div class="booking-item">
+                            <div class="booking-info">
+                                <h4>Carpentry Work</h4>
+                                <p>May 28, 2023</p>
+                            </div>
+                            <div>
+                                <span style="font-weight: 600;">₹1,800</span>
+                                <div style="font-size: 0.8rem; color: var(--gray);">Paid via UPI</div>
+                            </div>
+                        </div>
+                        <div class="booking-item">
+                            <div class="booking-info">
+                                <h4>AC Service</h4>
+                                <p>May 15, 2023</p>
+                            </div>
+                            <div>
+                                <span style="font-weight: 600;">₹1,200</span>
+                                <div style="font-size: 0.8rem; color: var(--gray);">Paid via Cash</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Profile Page -->
+    <div id="profile" class="page-container">
+        <div class="container">
+            <div class="profile-header">
+                <div class="profile-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="profile-details">
+                    <h2>Priya Patel</h2>
+                    <p>priya.patel@example.com • +91 98765 43210</p>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <span style="color: var(--gray); margin-left: 5px;">4.7</span>
+                    </div>
+                </div>
+                <div class="profile-edit">
+                    <button class="btn btn-secondary">Edit Profile</button>
+                </div>
+            </div>
+
+            <div class="profile-tabs">
+                <div class="profile-tab active">Personal Information</div>
+                <div class="profile-tab">Booking History</div>
+                <div class="profile-tab">Reviews</div>
+            </div>
+
+            <div class="dashboard-content">
+                <h3>Personal Information</h3>
+
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" class="form-control" value="Priya Patel">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" class="form-control" value="priya.patel@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" class="form-control" value="+91 98765 43210">
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <textarea id="address" class="form-control"
+                        rows="3">123 Main Street, Mumbai, Maharashtra 400001</textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="payment-preference">Preferred Payment Method</label>
+                    <select id="payment-preference" class="form-control">
+                        <option value="digital">Digital Payment (UPI/Card)</option>
+                        <option value="cash">Cash</option>
+                    </select>
+                </div>
+
+                <button class="btn btn-primary">Save Changes</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Page -->
+    <div id="login" class="page-container">
+        <div class="container">
+            <div class="auth-container">
+                <div class="auth-tabs">
+                    <div class="auth-tab active">Customer Login</div>
+                    <div class="auth-tab">Provider Login</div>
+                </div>
+
+                <div class="auth-form">
+                    <div class="form-group">
+                        <label for="login-email">Email Address</label>
+                        <input type="email" id="login-email" class="form-control" placeholder="Enter your email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="login-password">Password</label>
+                        <input type="password" id="login-password" class="form-control"
+                            placeholder="Enter your password">
+                    </div>
+
+                    <button class="btn btn-primary" style="width: 100%;" onclick="login()">Log In</button>
+
+                    <div style="text-align: center; margin: 20px 0;">
+                        <a href="#" style="color: var(--primary);">Forgot your password?</a>
+                    </div>
+
+                    <div class="social-login">
+                        <button class="social-btn google-btn">
+                            <i class="fab fa-google"></i> Google
+                        </button>
+                    </div>
+
+                    <div style="text-align: center; margin-top: 30px;">
+                        <p>Don't have an account? <a href="#" style="color: var(--primary);"
+                                onclick="showPage('signup')">Sign up</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Signup Page -->
+    <div id="signup" class="page-container">
+        <div class="container">
+            <div class="auth-container">
+                <div class="auth-tabs">
+                    <div class="auth-tab active">Customer Sign Up</div>
+                    <div class="auth-tab">Provider Sign Up</div>
+                </div>
+
+                <div class="auth-form">
+                    <div class="form-group">
+                        <label for="signup-name">Full Name</label>
+                        <input type="text" id="signup-name" class="form-control" placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signup-email">Email Address</label>
+                        <input type="email" id="signup-email" class="form-control" placeholder="Enter your email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signup-phone">Phone Number</label>
+                        <input type="tel" id="signup-phone" class="form-control" placeholder="Enter your phone number">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signup-password">Password</label>
+                        <input type="password" id="signup-password" class="form-control"
+                            placeholder="Create a password">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="signup-confirm-password">Confirm Password</label>
+                        <input type="password" id="signup-confirm-password" class="form-control"
+                            placeholder="Confirm your password">
+                    </div>
+
+                    <button class="btn btn-primary" style="width: 100%;" onclick="signup()">Create Account</button>
+
+                    <div class="social-login">
+                        <button class="social-btn google-btn">
+                            <i class="fab fa-google"></i> Google
+                        </button>
+                    </div>
+
+                    <div style="text-align: center; margin-top: 30px;">
+                        <p>Already have an account? <a href="#" style="color: var(--primary);"
+                                onclick="showPage('login')">Log in</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About & Contact Page -->
+    <div id="about" class="page-container">
+        <div class="container">
+            <div class="about-content">
+                <div class="mission-section">
+                    <div class="mission-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h2>Our Mission</h2>
+                    <p>To organize the unstructured service sector and empower local talent by connecting them with
+                        customers who need their skills.</p>
+                </div>
+
+                <h2 class="section-title">About SkillLink</h2>
+                <p class="section-subtitle">Learn more about our platform and how we're revolutionizing local services
+                </p>
+
+                <div class="features" style="margin-top: 40px;">
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>Our Story</h3>
+                        <p>Founded in 2022, SkillLink was created to solve the problem of finding reliable local service
+                            professionals. We noticed that customers often struggled to find trustworthy technicians,
+                            while skilled professionals had difficulty reaching potential clients.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Our Team</h3>
+                        <p>We're a diverse team of tech enthusiasts, service industry experts, and customer experience
+                            specialists working together to build the best platform for connecting customers with local
+                            service professionals.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Our Vision</h3>
+                        <p>We envision a future where finding a trusted service professional is as easy as ordering food
+                            online - transparent, reliable, and accessible to everyone.</p>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin: 60px 0;">
+                    <h3>Mobile App Coming Soon!</h3>
+                    <p>Stay tuned for our mobile app launch to book services on the go.</p>
+                    <div style="display: flex; justify-content: center; gap: 20px; margin-top: 20px;">
+                        <div style="text-align: center;">
+                            <i class="fab fa-apple" style="font-size: 3rem; color: var(--dark);"></i>
+                            <p>App Store</p>
+                        </div>
+                        <div style="text-align: center;">
+                            <i class="fab fa-google-play" style="font-size: 3rem; color: var(--dark);"></i>
+                            <p>Google Play</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 class="section-title">Contact Us</h2>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>123 Service Lane, Tech Park, Mumbai, Maharashtra 400001</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+91 22 1234 5678</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>hello@skilllink.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-clock"></i>
+                            <div>
+                                <h4>Business Hours</h4>
+                                <p>Monday - Saturday: 8:00 AM - 8:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-info">
+                        <h3>Send us a Message</h3>
+                        <div class="form-group">
+                            <label for="contact-name">Your Name</label>
+                            <input type="text" id="contact-name" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-email">Your Email</label>
+                            <input type="email" id="contact-email" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject">Subject</label>
+                            <input type="text" id="contact-subject" class="form-control">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message</label>
+                            <textarea id="contact-message" class="form-control" rows="4"></textarea>
+                        </div>
+                        <button class="btn btn-primary">Send Message</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>SkillLink</h3>
+                    <p>Connecting customers with trusted local service professionals for all home service needs.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="showPage('home')">Home</a></li>
+                        <li><a href="#" onclick="showPage('services')">Services</a></li>
+                        <li><a href="#" onclick="showPage('dashboard')">Dashboard</a></li>
+                        <li><a href="#" onclick="showPage('about')">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" onclick="showServiceDetails('electrician')">Electricians</a></li>
+                        <li><a href="#" onclick="showServiceDetails('plumber')">Plumbers</a></li>
+                        <li><a href="#" onclick="showServiceDetails('carpenter')">Carpenters</a></li>
+                        <li><a href="#" onclick="showServiceDetails('technician')">Technicians</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Service Lane, Mumbai</li>
+                        <li><i class="fas fa-phone"></i> +91 22 1234 5678</li>
+                        <li><i class="fas fa-envelope"></i> hello@skilllink.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 SkillLink. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Button -->
+    <div class="floating-btn" onclick="showPage('booking-flow')">
+        <i class="fas fa-calendar-plus"></i>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>
